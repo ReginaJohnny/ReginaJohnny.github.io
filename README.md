@@ -1,3 +1,3 @@
 # ReginaJohnny.github.io
 
-test-everything because i have no clue what im doing
+Github repository for the LT2 Calculator website.
