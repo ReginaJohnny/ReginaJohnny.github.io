@@ -27,10 +27,11 @@
     <section id="input">
         <div id="inputdiv">
             <label for="sizeX">X:</label>
-            <input type="number" id="sizeX" name="X" min="0.4" max="3"> <span>(Between 0.4 and 3)</span>
+            <input type="number" id="sizeX" name="X" min="0.4" max="3"> <span>(Between 0.4 and 3)</span> <span>Count &#8628;</span>
             <p></p>
             <label for="sizeY">Y:</label>
             <input type="number" id="sizeY" name="Y" min="0.4" max="2.4"> <span>(Between 0.4 and 2.4)</span>
+            <input type="number" id="count" min="1" max="99999">
             <p></p>
 
             <label for="sizeZ">Z:</label>
@@ -39,6 +40,7 @@
             <button id="startprogram">Calculate</button>
             <button id="presetMax">Preset MAX</button>
             <button id="preset1x1">Preset 1x1</button>
+            
             <script src="script.js"></script>
         </div>
     </section>
@@ -93,7 +95,7 @@
                 </tr>
                 <tr>
                     <td><img src="images/volcanotree.webp" alt="Volcano" style="width:75px;height:75px;"></td>
-                    <td>28$</td>
+                    <td>38$</td>
                     <td class="calculatedprice" id="volcanoprice">N/A</td>
                 </tr>
                 <tr>
@@ -118,7 +120,7 @@
                 </tr>
                 <tr>
                     <td><img src="images/frosttree.webp" alt="Frost" style="width:75px;height:75px;"></td>
-                    <td>106$</td>
+                    <td>86$</td>
                     <td class="calculatedprice" id="frostprice">N/A</td>
                 </tr>
                 <tr>
@@ -150,6 +152,16 @@
                     <td><img src="images/sinistertree.webp" alt="Sinister" style="width:75px;height:75px;"></td>
                     <td>90$</td>
                     <td class="calculatedprice" id="sinisterprice">N/A</td>
+                </tr>
+                <tr>
+                    <th></th>
+                    <th id="Custom">Custom</th>
+                    <th></th>
+                </tr>
+                <tr>
+                    <td><img src="images/THUMBtesttree.webp" alt="Custom" style="width:75px;height:75px;"></td>
+                    <td><input type="number" id="customX" name="Price" min="0" max="9999999999"></td>
+                    <td class="calculatedprice" id="customprice">N/A</td>
                 </tr>
             </table>
         </div>
