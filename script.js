@@ -1,7 +1,7 @@
 
 
-const treeList = ["oakprice","birchprice","cherryprice","elmprice","walnutprice","koaprice","firprice","palmprice","volcanoprice","snowglowprice","goldprice","zombieprice","cavecrawlerprice","frostprice","phantomprice","bluespruceprice","mapleprice","spookyprice","sinisterprice"];
-const multList = [10        ,15          ,10.5         ,6         ,11           ,26.4      ,18        ,32         ,28            ,10             ,36         ,30           ,35                ,106         ,420           ,40               ,16          ,54           ,90];
+const treeList = ["oakprice","birchprice","cherryprice","elmprice","walnutprice","koaprice","firprice","palmprice","volcanoprice","snowglowprice","goldprice","zombieprice","cavecrawlerprice","frostprice","phantomprice","bluespruceprice","mapleprice","spookyprice","sinisterprice","customprice"];
+const multList = [10        ,15          ,10.5         ,6         ,11           ,26.4      ,18        ,32         ,38            ,10             ,36         ,30           ,35                ,86         ,420           ,40               ,16          ,54           ,90             ,0];
 
 
 
@@ -12,7 +12,10 @@ function priceAdd(entry, price) {
 }
 
 function priceCalculate(unit, multiplier) {
-    //Calculates the sell price of a plank (units * multiplier)
+    //Calculates the sell price of a plank (units * multiplier);
+    if (multiplier == 0) {
+        multiplier = document.getElementById("customX").value;
+    }
     let result = Math.round(unit * multiplier);
     return result;
 }
@@ -40,8 +43,14 @@ function testFunction() {
         return
     }
 
+    let count = document.getElementById("count").value;
+    if (count < 1) {
+        alert("Count amount can not be less than 1")
+        return
+    }
+
     //Calculate units price (measurements multiplied to get m^3)
-    let units = valueX * valueY * valueZ;
+    let units = valueX * valueY * valueZ * count
 
     //For every entry in the treeList array, add/replace and calculate price
     for (let i = 0; i < treeList.length; i++) {
@@ -60,7 +69,7 @@ function presetMax() {
 function preset1x1() {
     document.getElementById("sizeX").value = 2;
     document.getElementById("sizeY").value = 1.8;
-    document.getElementById("sizeZ").value = 0.2;
+    document.getElementById("sizeZ").value = 0.3;
 }
 
 
@@ -69,7 +78,7 @@ function preset1x1() {
 
 
 
-
+document.getElementById("count").value = 1;
 
 document.getElementById("startprogram").addEventListener("click", testFunction);
 
