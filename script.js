@@ -1,7 +1,7 @@
 
 
 const treeList = ["oakprice","birchprice","cherryprice","elmprice","walnutprice","koaprice","firprice","palmprice","volcanoprice","snowglowprice","goldprice","zombieprice","cavecrawlerprice","frostprice","phantomprice","bluespruceprice","mapleprice","spookyprice","sinisterprice","customprice"];
-const multList = [10        ,15          ,10.5         ,6         ,11           ,26.4      ,18        ,32         ,38            ,10             ,36         ,30           ,35                ,86         ,420           ,40               ,16          ,54           ,90             ,0];
+const multList = [10        ,15          ,10.5         ,6         ,11           ,26.4      ,18        ,32         ,38            ,10             ,36         ,30           ,35                ,86          ,420           ,40               ,16          ,54           ,90             ,0];
 
 
 
